@@ -1,0 +1,15 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+#main_form_bg{
+    background-color: red;
+    background-image: url(../images/login_bg.png);
+    background-size: cover;
+    height: 100vh;
+}
+#btn_edit_parent_info{
+    cursor: pointer;
+}
